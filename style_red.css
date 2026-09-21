@@ -1,0 +1,395 @@
+/* ==========================================
+   Understanding why — Course Website
+   ========================================== */
+
+/* --- Reset & Base --- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --rose: #c45c6a;
+  --rose-light: #f5e0e3;
+  --rose-dark: #8a3a44;
+  --ink: #1e1a1b;
+  --ink-mid: #4a3f40;
+  --ink-muted: #7a6e6f;
+  --cream: #fdf8f4;
+  --cream-dark: #f2ebe2;
+  --border: #e0d5cc;
+  --font-display: 'Caprasimo', cursive;
+  --font-body: 'Apertura-regular', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--cream);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+a {
+  color: var(--rose-dark);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* --- Header --- */
+.header-wrapper {
+  background-color: var(--rose);
+  color: white;
+  padding: 0;
+}
+
+header {
+  text-align: center;
+  padding: 3rem 2rem 1.5rem;
+}
+
+.header-eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.85;
+  margin-bottom: 0.75rem;
+}
+
+header h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 6vw, 4.0rem);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.15;
+  margin-bottom: 0.6rem;
+  color: white;
+}
+
+.subtitle {
+  font-family: var(--font-body);
+  font-size: clamp(1.0rem, 2vw, 1.5rem);
+  font-weight: 400;
+  opacity: 0.9;
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+
+/* --- Nav --- */
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0;
+  background-color: var(--rose-dark);
+  padding: 0;
+}
+
+nav a {
+  color: rgba(255,255,255,0.88);
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.75rem 1.4rem;
+  text-decoration: none;
+  transition: background 0.15s, color 0.15s;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover {
+  background-color: rgba(255,255,255,0.1);
+  color: white;
+  text-decoration: none;
+  border-bottom-color: white;
+}
+
+/* --- Main container --- */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 2rem 4rem;
+}
+
+/* --- Section titles --- */
+.section-title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--rose);
+  margin-bottom: 1rem;
+}
+
+.section-title--large {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid var(--rose-light);
+  padding-bottom: 0.5rem;
+}
+
+/* --- About section --- */
+#about {
+  margin-bottom: 4rem;
+}
+
+.who-block {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 3rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.instructor-card {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex: 0 0 auto;
+}
+
+.instructor-photo-wrap {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid var(--rose-light);
+  flex-shrink: 0;
+  background-color: var(--cream-dark);
+}
+
+.instructor-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.instructor-info h3 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 0.2rem;
+}
+
+.instructor-info p {
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+  margin-bottom: 0.5rem;
+}
+
+.contact-links {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.contact-link {
+  color: var(--rose-dark);
+  font-size: 1.1rem;
+  transition: color 0.15s;
+}
+
+.contact-link:hover {
+  color: var(--rose);
+}
+
+
+.logistics-block {
+  flex: 1;
+  min-width: 240px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.logistics-item {
+  display: flex;
+  flex-direction; column;
+  gap: 0.4rem;
+  align-items: baseline;
+}
+
+.logistics-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--rose);
+  min-width: 90px;
+}
+.logistics-value {
+  font-size: 0.9rem;
+  color: var(--ink-mid);
+}
+
+/* What / Why block */
+.what-block {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+}
+
+@media (max-width: 640px) {
+  .what-block {
+    grid-template-columns: 1fr;
+  }
+}
+
+.what-col p,
+.why-col p {
+  font-size: 0.95rem;
+  color: var(--ink-mid);
+  margin-bottom: 0.9rem;
+}
+
+/* --- Classes section --- */
+#classes {
+  margin-bottom: 3rem;
+}
+
+.classes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.class-item {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--border);
+  transition: background 0.15s;
+}
+
+.class-item:first-child {
+  border-top: 1px solid var(--border);
+}
+
+.class-item:hover {
+  background-color: rgba(196, 92, 106, 0.03);
+}
+
+.class-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  min-width: 56px;
+  padding-top: 0.2rem;
+  flex-shrink: 0;
+}
+
+.class-num {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--rose);
+  line-height: 1;
+}
+
+.class-date {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  text-align: center;
+  letter-spacing: 0.03em;
+}
+
+.class-content {
+  flex: 1;
+}
+
+.class-title {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.4rem;
+}
+
+.class-desc {
+  font-size: 0.9rem;
+  color: var(--ink-mid);
+  margin-bottom: 0.75rem;
+  line-height: 1.65;
+}
+
+.class-readings {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.readings-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  margin-right: 0.25rem;
+}
+
+.reading-link {
+  font-size: 0.8rem;
+  color: var(--rose-dark);
+  background-color: var(--rose-light);
+  padding: 0.15rem 0.6rem;
+  border-radius: 100px;
+  transition: background 0.15s;
+}
+
+.reading-link:hover {
+  background-color: #e8b8bf;
+  text-decoration: none;
+}
+
+/* --- Footer --- */
+footer {
+  background-color: var(--rose-dark);
+  color: rgba(255,255,255,0.7);
+  text-align: center;
+  padding: 1.5rem 2rem;
+  font-size: 0.82rem;
+  font-family: var(--font-body);
+}
+
+footer a {
+  color: rgba(255,255,255,0.9);
+}
+
+footer a:hover {
+  color: white;
+}
+
+/* --- Mobile --- */
+@media (max-width: 600px) {
+  .who-block {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .class-item {
+    gap: 1rem;
+  }
+
+  .class-meta {
+    min-width: 44px;
+  }
+
+  .class-num {
+    font-size: 1.2rem;
+  }
+}
