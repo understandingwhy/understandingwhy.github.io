@@ -8,13 +8,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Montserrat:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-  <link rel="stylesheet" href="style_red.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <div class="header-wrapper">
   <header>
-    <div class="header-eyebrow">JHU Intersession 2026</div>
+    <div class="header-eyebrow">JHU Intersession 2027</div>
     <h1>Understanding why</h1>
     <p class="subtitle">The psychology of explanation</p>
   </header>
@@ -45,8 +45,8 @@
               <a href="mailto:sberson1@jh.edu" class="contact-link" title="Email">
                 <i class="fa-solid fa-envelope"></i>
               </a>
-              <a href="https://sallyberson.bsky.social" target="_blank" class="contact-link" title="Bluesky">
-                <i class="fa-brands fa-bluesky"></i>
+              <a href="https://sallyberson.github.io" target="_blank" class="contact-link" title="Website">
+                <i class="fa-solid fa-globe"></i>
               </a>
             </div>
           </div>
@@ -59,7 +59,7 @@
           </div>
           <div class="logistics-item">
             <span class="logistics-label">Office hours</span>
-            <span class="logistics-value">XX &amp; XX, X–Xpm &nbsp;@&nbsp; Ames 200C (and by appointment)</span>
+            <span class="logistics-value">Tuesdays &amp; Thursdays 2:30-3:30pm &nbsp;@&nbsp; Ames 200C (and by appointment)</span>
           </div>
         </div>
       </div>
@@ -67,7 +67,7 @@
       <div class="what-block">
         <div class="what-col">
           <h2 class="section-title"> What is this course about?</h2>
-          <p>Why do things fall up instead of down? Why did I get a C on the test that I studied hours for? Why does the dining hall serve chicken that is simultaneously burnt and raw? Every day, we encounter countless situations that leave us with a desire for explanation. Through coursework, class trips to science and art museums, and a visit from a magician, students will learn about the psychology of explanation and how explanations help us better understand the world around us. This course will cover topics such as: the origins of explanatory reasoning in history (e.g., debates about gravity from the 16th century) and development (e.g., can babies and non-human primates explain?); common pitfalls in our ability to explain; and the ways we can use explanatory reasoning to better understand our classes, minds, and lives broadly.</p>
+          <p>Why did I get a C on the test that I studied hours for? Why does the dining hall serve chicken that is simultaneously burnt and raw? Every day, we encounter countless situations that leave us with a desire for explanation. Through coursework, a class trip to the Maryland Science Center, and a visit from a magician, students will explore the psychology of explanation. This course will cover topics including whether babies and non-human animals can explain, what sparks our curiosity, why we prefer simple explanations even when they’re wrong, and how explaining helps us better understand our classes, minds, and the world around us.</p>
         </div>
         <div class="why-col">
           <h2 class="section-title">Learning goals</h2>
@@ -76,7 +76,7 @@
   <li>Learn about the history, origins, and development of explanatory reasoning.</li>
   <li>Discover the many ways in which explanations help us understand the world around us.</li>
   <li>Experience the drive to explain during a visit with a magician(!).</li>
-  <li>Apply knowledge of explanations to real world examples during fun class trips to art and science museums.</li>
+  <li>Apply knowledge of explanations to real world examples during a class trip to the Maryland Science Center.</li>
 </ul>
 </p>
         </div>
@@ -96,11 +96,13 @@
             <span class="class-date">Mon, Jan 11</span>
           </div>
           <div class="class-content">
-            <h3 class="class-title">Course introduction & the history of scientific explanations</h3>
+            <h3 class="class-title">Course introduction</h3>
             <p class="class-desc">Who are you? Who am I? What is this course about? </p>
-            <div class="class-readings">
-              <span class="readings-label">Reading</span>
-              <a href="#" class="reading-link">The syllabus</a>
+            <div class="class-actions">
+              <button type="button" class="reveal-btn" aria-expanded="false" aria-controls="todo-01">To do before class</button>
+            </div>
+            <div class="reveal-panel" id="todo-01" hidden>
+              <p class="todo-text">Read the syllabus!</p>
             </div>
           </div>
         </div>
@@ -111,12 +113,18 @@
             <span class="class-date">Tue, Jan 12</span>
           </div>
           <div class="class-content">
-            <h3 class="class-title">Explanation and understanding</h3>
-            <p class="class-desc">When, why, and how does explaining help us understand?.</p>
-            <div class="class-readings">
-              <span class="readings-label">Readings</span>
+            <h3 class="class-title">Explanation & understanding</h3>
+            <p class="class-desc">How does explaining help us understand? Is our drive to explain always a good thing?</p>
+            <div class="class-actions">
+              <button type="button" class="reveal-btn" aria-expanded="false" aria-controls="readings-02">Readings</button>
+              <button type="button" class="reveal-btn" aria-expanded="false" aria-controls="todo-02">To do before class</button>
+            </div>
+            <div class="reveal-panel class-readings" id="readings-02" hidden>
               <a href="#" class="reading-link">Lombrozo Ted Talk</a>
-              <a href="#" class="reading-link"> TBD </a>
+              <a href="#" class="reading-link"> Walker &amp; Lombrozo (2017) </a>
+            </div>
+            <div class="reveal-panel" id="todo-02" hidden>
+              <p class="todo-text">Assignment to be announced.</p>
             </div>
           </div>
         </div>
@@ -128,11 +136,17 @@
           </div>
           <div class="class-content">
             <h3 class="class-title">How to explain</h3>
-            <p class="class-desc">What makes a good vs a bad explanation? When should we use different explanations?</p>
-            <div class="class-readings">
-              <span class="readings-label">Readings</span>
+            <p class="class-desc">What makes something a good explanation? Are we good at identifying good explanations?</p>
+            <div class="class-actions">
+              <button type="button" class="reveal-btn" aria-expanded="false" aria-controls="readings-03">Readings</button>
+              <button type="button" class="reveal-btn" aria-expanded="false" aria-controls="todo-03">To do before class</button>
+            </div>
+            <div class="reveal-panel class-readings" id="readings-03" hidden>
               <a href="#" class="reading-link">Weisberg et al. (2008)</a>
-              <a href="#" class="reading-link">Cruz & Lombrozo (2025)</a>
+              <a href="#" class="reading-link">Simplicity paper tbd</a>
+            </div>
+            <div class="reveal-panel" id="todo-03" hidden>
+              <p class="todo-text">Assignment to be announced.</p>
             </div>
           </div>
         </div>
@@ -143,12 +157,18 @@
             <span class="class-date">Thu, Jan 14</span>
           </div>
           <div class="class-content">
-            <h3 class="class-title">Origins of explanatory reasoning</h3>
-            <p class="class-desc">Is the ability to explain unique to humans? Can babies explain?</p>
-            <div class="class-readings">
-              <span class="readings-label">Readings</span>
-              <a href="#" class="reading-link">Stahl &amp; Feigenson (2015)</a>
-              <a href="#" class="reading-link">Perez &amp; Feigenson (2022)</a>
+            <h3 class="class-title">Kinds of explanations</h3>
+            <p class="class-desc">What are the different kinds of explanations? What influences the kinds of explanations children and adults prefer?</p>
+            <div class="class-actions">
+              <button type="button" class="reveal-btn" aria-expanded="false" aria-controls="readings-04">Readings</button>
+              <button type="button" class="reveal-btn" aria-expanded="false" aria-controls="todo-04">To do before class</button>
+            </div>
+            <div class="reveal-panel class-readings" id="readings-04" hidden>
+              <a href="#" class="reading-link">Kelemen (2004)</a>
+              <a href="#" class="reading-link">Kelemen et al. (2013))</a>
+            </div>
+            <div class="reveal-panel" id="todo-04" hidden>
+              <p class="todo-text">Assignment to be announced.</p>
             </div>
           </div>
         </div>
@@ -159,12 +179,18 @@
             <span class="class-date">Fri, Jan 15</span>
           </div>
           <div class="class-content">
-            <h3 class="class-title">Explanatory reasoning in childhood</h3>
-            <p class="class-desc">What kinds of explanations do children prefer? What factors influence children’s explanatory reasoning?</p>
-            <div class="class-readings">
-              <span class="readings-label">Readings</span>
-              <a href="#" class="reading-link">Kelemen (1999)</a>
+            <h3 class="class-title">Curiosity</h3>
+            <p class="class-desc">What makes us want to explain?</p>
+            <div class="class-actions">
+              <button type="button" class="reveal-btn" aria-expanded="false" aria-controls="readings-05">Readings</button>
+              <button type="button" class="reveal-btn" aria-expanded="false" aria-controls="todo-05">To do before class</button>
+            </div>
+            <div class="reveal-panel class-readings" id="readings-05" hidden>
+              <a href="#" class="reading-link">Lewry & Lombrozo (2023)</a>
               <a href="#" class="reading-link">TBD</a>
+            </div>
+            <div class="reveal-panel" id="todo-05" hidden>
+              <p class="todo-text">Assignment to be announced.</p>
             </div>
           </div>
         </div>
@@ -186,12 +212,18 @@
             <span class="class-date">Tue, Jan 19</span>
           </div>
           <div class="class-content">
-            <h3 class="class-title">Surprise as a driver of explanatory reasoning (& a special visit from a magician!)</h3>
-            <p class="class-desc">What makes us want explanations? To what extent are the drivers of explanatory reasoning continuous throughout the lifespan?</p>
-            <div class="class-readings">
-              <span class="readings-label">Readings</span>
+            <h3 class="class-title">Surprise! Visit from a magician</h3>
+            <p class="class-desc">How can you be surprised even when you know you're about to be surprised?</p>
+            <div class="class-actions">
+              <button type="button" class="reveal-btn" aria-expanded="false" aria-controls="readings-07">Readings</button>
+              <button type="button" class="reveal-btn" aria-expanded="false" aria-controls="todo-07">To do before class</button>
+            </div>
+            <div class="reveal-panel class-readings" id="readings-07" hidden>
               <a href="#" class="reading-link">TBD</a>
               <a href="#" class="reading-link">TBD</a>
+            </div>
+            <div class="reveal-panel" id="todo-07" hidden>
+              <p class="todo-text">Assignment to be announced.</p>
             </div>
           </div>
         </div>
@@ -202,12 +234,18 @@
             <span class="class-date">Wed, Jan 20</span>
           </div>
           <div class="class-content">
-            <h3 class="class-title">Explanations in the wild: Class trip to an art museum</h3>
-            <p class="class-desc">What kinds of explanations do you see? Do some make you more interested in the work than others?</p>
-            <div class="class-readings">
-              <span class="readings-label">Readings</span>
-              <a href="#" class="reading-link">Sulik et al. (2023)</a>
-              <a href="#" class="reading-link">TBD</a>
+            <h3 class="class-title">Origins of explanatory reasoning</h3>
+            <p class="class-desc">When does the ability to explain emerge in humans? Is this ability unique to humans?</p>
+            <div class="class-actions">
+              <button type="button" class="reveal-btn" aria-expanded="false" aria-controls="readings-08">Readings</button>
+              <button type="button" class="reveal-btn" aria-expanded="false" aria-controls="todo-08">To do before class</button>
+            </div>
+            <div class="reveal-panel class-readings" id="readings-08" hidden>
+              <a href="#" class="reading-link">Perez &amp; Feigenson (2022)</a>
+              <a href="#" class="reading-link">Povinelli &amp; Dunphy (2001)</a>
+            </div>
+            <div class="reveal-panel" id="todo-08" hidden>
+              <p class="todo-text">Assignment to be announced.</p>
             </div>
           </div>
         </div>
@@ -219,11 +257,17 @@
           </div>
           <div class="class-content">
             <h3 class="class-title">Explanations in the wild: Class trip to a science museum</h3>
-            <p class="class-desc">What kinds of explanations do you see? How do they differ from the art museum?</p>
-            <div class="class-readings">
-              <span class="readings-label">Readings</span>
+            <p class="class-desc">What kinds of explanations do you see? Are some more satisfying than others?</p>
+            <div class="class-actions">
+              <button type="button" class="reveal-btn" aria-expanded="false" aria-controls="readings-09">Readings</button>
+              <button type="button" class="reveal-btn" aria-expanded="false" aria-controls="todo-09">To do before class</button>
+            </div>
+            <div class="reveal-panel class-readings" id="readings-09" hidden>
+              <a href="#" class="reading-link">Explanations in the wild. Sulik et al. (2023)</a>
               <a href="#" class="reading-link">TBD</a>
-              <a href="#" class="reading-link">TBD</a>
+            </div>
+            <div class="reveal-panel" id="todo-09" hidden>
+              <p class="todo-text">Assignment to be announced.</p>
             </div>
           </div>
         </div>
@@ -249,6 +293,19 @@
 <footer>
   <p>Understanding why &nbsp;·&nbsp; JHU Intersession 2026 &nbsp;·&nbsp; <a href="mailto:sberson1@jh.edu">sberson1@jh.edu</a></p>
 </footer>
+
+<script>
+  // Each button toggles the panel named in its aria-controls attribute
+  var buttons = document.querySelectorAll('.reveal-btn');
+  buttons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      var panel = document.getElementById(button.getAttribute('aria-controls'));
+      var isOpen = button.getAttribute('aria-expanded') === 'true';
+      button.setAttribute('aria-expanded', String(!isOpen));
+      panel.hidden = isOpen;
+    });
+  });
+</script>
 
 </body>
 </html>
