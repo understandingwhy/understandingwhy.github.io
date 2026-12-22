@@ -395,6 +395,11 @@ nav a:hover {
   color: var(--ink-mid);
 }
 
+.slides-text {
+  font-size: 0.9rem;
+  color: var(--ink-mid);
+}
+
 .readings-label {
   font-size: 0.72rem;
   font-weight: 700;
